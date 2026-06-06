@@ -1,0 +1,4 @@
+comment = 'Query Executor and Planner Hooks Extension'
+default_version = '0.0.1'
+relocatable = true
+module_pathname = '$libdir/myqueryhook'

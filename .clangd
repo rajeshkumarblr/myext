@@ -1,0 +1,5 @@
+CompileFlags:
+  Add:
+    - "-I/usr/include/postgresql/16/server"
+    - "-I/usr/include/postgresql/internal"
+    - "-I/usr/include/libxml2"
